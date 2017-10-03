@@ -1,3 +1,5 @@
+[ ![](images/kitematic-install-1.png) ](images/kitematic-install-0.png)
+
 [ ![](images/kitematic-install-1.png) ](images/kitematic-install-1.png)
 
 [ ![](images/kitematic-install-2.png) ](images/kitematic-install-2.png)
