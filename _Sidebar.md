@@ -6,7 +6,7 @@
 * [[Installation]]
 * [[FAQ]]
 
-**OpenDXL Broker Management Console**
+**Management Console**
 
 * Test
 
