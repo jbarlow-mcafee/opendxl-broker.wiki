@@ -4,7 +4,7 @@
 
 * [[Overview]]
 * [[Installation]]
-  * User Interface (Kitematic)
+  * Graphical (Kitematic)
   * Command Line
 * [[Configuration and Logging]]
 * [[FAQ]]
