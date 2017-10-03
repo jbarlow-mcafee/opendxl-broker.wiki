@@ -15,4 +15,4 @@ Once the `Generate` button is pressed, a client configuration bundle named `open
 | dxlclient.config | Contains the information necessary for an OpenDXL Client to connect to the OpenDXL Broker. The information in this file includes the IP addresses/hosts and ports for the broker along with the locations of required PKI files. |
 | client.key | The private key for the OpenDXL Client. |
 | client.crt | The certificate for the OpenDXL Client. |
-| ca-broker.crt | The certificate for the OpenDXL Client. |
+| ca-broker.crt | The bundle of certificate authorities (CAs) for the broker. This bundle is used by an OpenDXL client to determine the authenticity of the broker that is being connected to. |
