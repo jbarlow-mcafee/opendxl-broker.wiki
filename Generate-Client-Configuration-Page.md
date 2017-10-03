@@ -5,3 +5,5 @@ The "Generate Client Configuration" page is used to generate a client configurat
 The only required field in the form is "Common Name" which is a human readable name that can be used to identify the certificate. 
 
 In the screenshot above, a certificate is being generated for use with the [OpenDXL MaxMind Service](https://github.com/opendxl/opendxl-maxmind-service-python). A common name of "maxmindservice" was selected to identity this certificate. 
+
+# Client Configuration Bundle
