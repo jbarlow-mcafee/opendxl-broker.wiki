@@ -3,7 +3,7 @@
 * [Overview](#overview)
 * [Directory Structure and File Summary](#directory-structure-and-file-summary)
 * File Details
-  * Foo
+  * dxlbroker.conf
   * Bar
 
 # Overview
@@ -57,4 +57,6 @@ Each of the files and directories listed above are described in detail below.
 | | console.log | The log file for the OpenDXL Broker Management Console. |
 | | dxlbroker.log | The log file for the OpenDXL Broker. |
 
+# dxlbroker.conf
 
+sdfsdfsdf
