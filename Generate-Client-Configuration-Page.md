@@ -7,3 +7,5 @@ The only required field in the form is "Common Name" which is a human readable n
 In the screenshot above, a certificate is being generated for use with the [OpenDXL MaxMind Service](https://github.com/opendxl/opendxl-maxmind-service-python). A common name of "maxmindservice" was selected to identity this certificate. 
 
 # Client Configuration Bundle
+
+Once the "Generate" button is pressed, a client configuration bundle named "opendxlclientconfig.zip" will be generated and downloaded. 
