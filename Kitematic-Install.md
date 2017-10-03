@@ -11,3 +11,7 @@
 [ ![](images/kitematic-install-5.png) ](images/kitematic-install-5.png)
 
 [ ![](images/kitematic-install-files.png) ](images/kitematic-install-files.png)
+
+[ ![](images/consolelogin.png) ](images/consolelogin.png)
+
+
