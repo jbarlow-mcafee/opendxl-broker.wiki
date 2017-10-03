@@ -25,7 +25,7 @@ The next step is to pull the OpenDXL Broker Docker image from Docker Hub and cre
 
 [ ![](images/kitematic-install-1.png) ](images/kitematic-install-1.png)
 
-If no containers currently exist, type "opendxl-broker" in the search field as shown above. If containers do exist, client the **`+ NEW`** button in the upper-left corner of the interface to display the search field.
+Type "opendxl-broker" in the search field as shown above. If the search field is not currently being displayed, click the **`+ NEW`** button in the upper-left corner of the interface and then perform the search.
 
 
 [ ![](images/kitematic-install-2.png) ](images/kitematic-install-2.png)
