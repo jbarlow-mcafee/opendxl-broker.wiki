@@ -1,3 +1,3 @@
-The "Broker Details" contains information about the OpenDXL Broker.
+The "Broker Details" page contains high-level information about the OpenDXL Broker.
 
 [[images/brokerdetails.png]]
