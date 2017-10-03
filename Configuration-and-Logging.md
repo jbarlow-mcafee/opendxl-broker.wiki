@@ -60,7 +60,12 @@ Each of the files and directories listed above are described in detail below.
 
 # dxlbroker.conf
 
-sdfsdfsdf
+The `dxlbroker.conf` file contains configuration settings for the OpenDXL Broker. While the majority of settings in this file should not be changed, the following table contains a subset of properties that are candidates for modification:
+
+| Name | Default | Description |
+| -----|---------|-------------|
+| messageSizeLimit | 1048576 | The maximum message size that can be sent over the fabric. |
+
 
 # dxlconsole.conf
 
