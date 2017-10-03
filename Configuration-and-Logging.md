@@ -8,7 +8,12 @@
 * [Docker Support](#docker-support)
 * [Example Usage](#example-usage)
 
+
+# Overview
+
 The following file structure will be created in the specified output directory when the OpenDXL Bootstrap application is executed with the `application-template`.
+
+# File Descriptions
 
 The BLAH BLAH is as follows:
 
