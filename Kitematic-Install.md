@@ -6,6 +6,8 @@ Prior to installing the OpenDXL Broker, create a directory structure to contain 
 
 It is highly recommended that a root "opendxl" directory exists. This root directory will be common across the OpenDXL Broker, applications, and clients. Within the root "opendxl" directory, create a "opendxl-broker" directory which will contain the configuration and log files for the broker. 
 
+[ ![](images/kitematic-install-0.png) ](images/kitematic-install-0.png)
+
 The structure should look as follows:
 
 ```
@@ -17,7 +19,6 @@ opendxl\
 >
 > **For example:** `C:\Users\myuser\opendxl\openxl-broker`
 
-[ ![](images/kitematic-install-0.png) ](images/kitematic-install-0.png)
 
 [ ![](images/kitematic-install-1.png) ](images/kitematic-install-1.png)
 
