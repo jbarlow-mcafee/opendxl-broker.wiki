@@ -6,6 +6,5 @@ The default user name and password are as follows:
 
 |           |             |
 |-----------|-------------|
-| User name | `admin`     |
-| Password  | `password`  | 
-|-----------|-------------|
+| User name: | `admin`     |
+| Password:  | `password`  | 
