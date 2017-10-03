@@ -1,5 +1,5 @@
 [ ![](images/kitematic-install-1.png) ](images/kitematic-install-1.png)
-<div style="text-align:center; font-weight:bold">(Click to zoom)**</p>
+<div style="text-align:center; font-weight:bold">(Click to zoom)</div>
 
 
 [ ![](images/kitematic-install-2.png) ](images/kitematic-install-2.png)
