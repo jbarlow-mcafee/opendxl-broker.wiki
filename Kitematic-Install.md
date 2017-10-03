@@ -12,6 +12,6 @@
 
 [ ![](images/kitematic-install-files.png) ](images/kitematic-install-files.png)
 
-[ ![](images/consolelogin.png) ](images/consolelogin.png)
+[ ![](images/console-login.png) ](images/console-login.png)
 
 
