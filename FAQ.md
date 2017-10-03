@@ -11,4 +11,4 @@
 
 **Q:** <a name="docker">Can OpenDXL Brokers be run without Docker?</a>
 
->**A:** The only currently supported delivery mechanism for the OpenDXL Broker is as a Docker image.
+>**A:** The only currently supported delivery mechanism for the OpenDXL Broker is a Docker image.
