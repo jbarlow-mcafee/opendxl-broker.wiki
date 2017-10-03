@@ -12,7 +12,7 @@ This pages contains descriptions of the configuration and logging files that are
 
 # Directory Structure and File Summary
 
-The BLAH BLAH is as follows:
+The directory structure of the OpenDXL Broker logging and configuration files is as follows:
 
 ```
 config\
