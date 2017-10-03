@@ -2,6 +2,9 @@
 
 * [Overview](#overview)
 * [Directory Structure](#directory-structure)
+* File Details
+  * Foo
+  * Bar
 
 # Overview
 
