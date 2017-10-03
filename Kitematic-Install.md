@@ -29,6 +29,10 @@ Type "opendxl-broker" in the search field as shown above. If the search field is
 
 Click the **`CREATE`** button for the `opendxl\opendxl-broker` Docker image as shown above. The Docker image will be downloaded and a local container will be created.
 
+## Configure Container Ports
+
+blah blah
+
 [ ![](images/kitematic-install-2.png) ](images/kitematic-install-2.png)
 
 [ ![](images/kitematic-install-3.png) ](images/kitematic-install-3.png)
