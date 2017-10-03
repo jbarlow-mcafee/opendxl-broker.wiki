@@ -65,6 +65,7 @@ The `dxlbroker.conf` file contains configuration settings for the OpenDXL Broker
 | Name | Default | Description |
 | -----|---------|-------------|
 | messageSizeLimit | 1048576 | The maximum message size that can be sent over the fabric. |
+| logLevel | info | The logging level for the broker. Valid values include: `debug`, `info`, `warn`, and `error`. |
 
 
 # dxlconsole.conf
