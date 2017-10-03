@@ -29,3 +29,4 @@ Each of the files and directories listed above are described in detail below.
 | ----------|------|-------------|
 | config\\ | | This directory and its sub-directories contain all of the configuration files for the OpenDXL Broker and its associated management console. |
 | | dxlbroker.conf | The configuration file for the OpenDXL broker. See BLAHBLAH for detailed information regarding this configuration file. |
+| console\\ | | This directory contains configuration files for the OpenDXL Broker Management Console. |
