@@ -4,6 +4,7 @@
 
 * [[Overview]]
 * [[Installation]]
+* [[Configuration and Logging Files]]
 * [[FAQ]]
 
 **Management Console**
