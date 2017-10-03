@@ -2,9 +2,9 @@ A user name and password must be provided to login to the OpenDXL Broker Console
 
 [[images/consolelogin.png]]
 
-The default user name and password are as follows:
+The default login credentaions are as follows:
 
 | Field     | Value       |
 |-----------|-------------|
-| User name: | `admin`     |
-| Password:  | `password`  | 
+| username | `admin`     |
+| password  | `password`  | 
