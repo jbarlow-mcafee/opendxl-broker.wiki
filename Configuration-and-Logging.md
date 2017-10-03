@@ -13,7 +13,7 @@
 
 The following file structure will be created in the specified output directory when the OpenDXL Bootstrap application is executed with the `application-template`.
 
-# Files Overview
+# File Structure and Overview
 
 The BLAH BLAH is as follows:
 
