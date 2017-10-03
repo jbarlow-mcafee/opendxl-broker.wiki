@@ -9,3 +9,7 @@ In the screenshot above, a certificate is being generated for use with the [Open
 # Client Configuration Bundle
 
 Once the `Generate` button is pressed, a client configuration bundle named `opendxlclientconfig.zip` will be generated and downloaded. The bundle contains the files necessary for an OpenDXL Client to connect to the OpenDXL Broker.
+
+| File | Description |
+| ----------|------|-------------|
+| dxlclient.config | Contains the information necessary for an OpenDXL Client to connect to the OpenDXL Broker. The information in this file includes the IP addresses and ports for the broker along with the locations of PKI files. |
