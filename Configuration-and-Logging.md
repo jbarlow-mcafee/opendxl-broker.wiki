@@ -33,5 +33,5 @@ Each of the files and directories listed above are described in detail below.
 | | dxlclient.config | This file contains the information necessary for the OpenDXL Broker Management Console to connect to the OpenDXL Broker. <br><br>NOTE: This file should never need to be modified. |
 | | dxlclient.config.tmpl | This template file is used to create the client configuration file that is included with a generated client configuration package (see TODO). <br><br>The `dxlclient.config` file that is created from this template contains the settings necessary for OpenDXL clients to connect to the OpenDXL Broker.<br><br>This file can be edited to include additional host names and/or IP addresses for resolving a connection to the OpenDXL Broker. |
 | | dxlconsole.config | The configuration file for the OpenDXL Broker Management Console. <br><br>See TODO for detailed information regarding this configuration file. |
-
+| | logging.config | Configuration file that contains logging settings for the OpenDXL Broker Management Console.  |
 
