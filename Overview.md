@@ -1,6 +1,6 @@
 The OpenDXL Broker Management Console is a web-based interface for managing and monitoring the OpenDXL Broker. 
 
-See the following pages for details on the console:
+See the following Wiki pages for details on the console:
 
 * [[Login Page]]
 * [[Fabric Monitor Page]]
