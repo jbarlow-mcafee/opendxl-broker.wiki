@@ -11,4 +11,4 @@
 
 **Q:** <a name="docker">Can OpenDXL Brokers be run without Docker?</a>
 
->**A:** The OpenDXL Broker is currently only being delivered as a Docker image.
+>**A:** The OpenDXL Broker is currently only being made available as a Docker image.
