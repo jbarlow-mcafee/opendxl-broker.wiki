@@ -1,5 +1,7 @@
 The following file structure will be created in the specified output directory when the OpenDXL Bootstrap application is executed with the `application-template`.
 
+The BLAH BLAH is as follows:
+
 ```
 config\
     dxlbroker.conf
