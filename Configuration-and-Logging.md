@@ -49,5 +49,8 @@ Each of the files and directories listed above are described in detail below.
 | keystore\\ | | This directory contains the required PKI files for the OpenDXL Broker. |
 | | broker.crt | The certificate for the OpenDXL Broker. |
 | | broker.key | The private key for the OpenDXL Broker. |
-| | ca-broker.crt | The bundle of certificate authorities for the broker. This bundle is used by OpenDXL clients to validate the authenticity of the broker that is being connected to.  |
+| | ca-broker.crt | The bundle of certificate authorities (CAs) for the broker. This bundle is used by OpenDXL clients to determine the authenticity of the broker that is being connected to.  |
+| | ca-broker.key | The private key for the Broker Certificate Authority (CA). This key is used to sign broker certificates. |
+| | ca-client.crt | The bundle of certificate authorities (CAs) for OpenDXL clients. This bundle is used by the broker to determine the authenticity of connecting OpenDXL clients. |
+
 
