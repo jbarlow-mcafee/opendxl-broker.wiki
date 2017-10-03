@@ -8,3 +8,5 @@ The default login credentials are as follows:
 |-----------|-------------|
 | username | `admin`     |
 | password  | `password`  | 
+
+The default login credentials should be changed after installing the OpenDXL Broker. See the [dxlconsole.conf](Configuration-and-Logging#dxlconsoleconf) file for details on changing the user name and password.
