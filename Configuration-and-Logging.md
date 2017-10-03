@@ -3,7 +3,7 @@
 * [Overview](#overview)
 * [Directory Structure and File Summary](#directory-structure-and-file-summary)
 * Detailed file descriptions
-  * [dxlbroker.conf](#dxlbroker\.conf)
+  * [dxlbroker.conf](#dxlbrokerconf)
   * Bar
 
 # Overview
