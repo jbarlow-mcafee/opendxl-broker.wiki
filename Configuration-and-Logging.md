@@ -1,7 +1,7 @@
 ### Table of Contents
 
 * [Overview](#overview)
-* [Directory Structure](#directory-structure)
+* [Directory Structure and File Summary](#directory-structure-and-file-summary)
 * File Details
   * Foo
   * Bar
@@ -10,7 +10,7 @@
 
 The following file structure will be created in the specified output directory when the OpenDXL Bootstrap application is executed with the `application-template`.
 
-# Directory Structure
+# Directory Structure and File Summary
 
 The BLAH BLAH is as follows:
 
