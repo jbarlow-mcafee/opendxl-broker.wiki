@@ -11,8 +11,8 @@
 
 **Management Console**
 
-* Overview
-* Fabric Monitor Page
-* Generate Client Configuration Page
-* Broker Details Page
+* [[Overview]]
+* [[Fabric Monitor Page]]
+* [[Generate Client Configuration Page]]
+* [[Broker Details Page]]
 
