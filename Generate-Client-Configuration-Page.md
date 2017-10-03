@@ -1,3 +1,3 @@
-The "Generate Client Configuration" page is used to generate a client configuration bundle that contains the files necessary to have an OpenDXL client connect to the OpenDXL Broker.
+The "Generate Client Configuration" page is used to generate a client configuration bundle that contains the files necessary for an OpenDXL Client to connect to the OpenDXL Broker.
 
 [[images/generateclientconfiguration.png]]
