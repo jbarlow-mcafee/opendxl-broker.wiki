@@ -11,5 +11,8 @@
 
 **Management Console**
 
-* Test
+* Overview
+* Fabric Monitor Page
+* Generate Client Configuration Page
+* Broker Details Page
 
