@@ -1,6 +1,6 @@
 This page walks through the steps necessary to install the OpenDXL Broker using the Kitematic Graphical User Interface. 
 
-## Create OpenDXL stucture
+## Create OpenDXL directory stucture
 
 Prior to installing the OpenDXL Broker, create a directory structure to contain the broker's configuration and log files. 
 
