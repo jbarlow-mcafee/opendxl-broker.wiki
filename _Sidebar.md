@@ -4,7 +4,7 @@
 
 * [[Overview]]
 * [[Installation]]
-  * Graphical (Kitematic)
+  * [Graphical](Kitematic-Install) (Kitematic)
   * Command Line
 * [[Configuration and Logging]]
 * [[FAQ]]
