@@ -7,8 +7,8 @@
 
 **Q:** <a name="bridging">Is it possible to "bridge" multiple OpenDXL Brokers?</a>
 
->**A:** OpenDXL Brokers do not currently support bridging.
+>**A:** OpenDXL Brokers do not currently support bridging (may be added in a future release).
 
 **Q:** <a name="docker">Can OpenDXL Brokers be run without Docker?</a>
 
->**A:** Currently, the OpenDXL Broker is only being delivered as a Docker image.
+>**A:** The only delivery mechanism currently supported for the OpenDXL Broker is a Docker image.
