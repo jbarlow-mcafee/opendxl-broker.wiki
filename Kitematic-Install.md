@@ -2,7 +2,10 @@ This page walks through the steps necessary to install the OpenDXL Broker using 
 
 ## Create OpenDXL stucture
 
-The first step.
+Prior to installing the OpenDXL Broker, create a directory structure to contain the broker's configuration and log files. 
+
+It is highly recommended that a root "opendxl" directory exists. This root directory will be common across the OpenDXL Broker, applications, clients, etc. Within the root "opendxl" directory, create a "opendxl-broker" directory which will contain the configuration and log files for the broker. 
+
 
 [ ![](images/kitematic-install-0.png) ](images/kitematic-install-0.png)
 
