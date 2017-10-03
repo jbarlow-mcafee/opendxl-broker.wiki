@@ -13,9 +13,9 @@ opendxl\
     opendxl-broker\
 ```
 
-> **NOTE: Windows versions prior to Windows 10 must create this structure under the current user's directory within the Windows "Users" directory. 
+> **NOTE:** Windows versions prior to Windows 10 must create this structure under the current user's directory within the Windows "Users" directory. 
 >
-> For example: `C:\Users\myuser\opendxl\openxl-broker` **
+> For example: `C:\Users\myuser\opendxl\openxl-broker`
 
 [ ![](images/kitematic-install-0.png) ](images/kitematic-install-0.png)
 
