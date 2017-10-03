@@ -1,6 +1,6 @@
 This page walks through the steps necessary to install the OpenDXL Broker using the Docker Kitematic Graphical User Interface. 
 
-## Create OpenDXL directory stucture
+## Create OpenDXL Directory Stucture
 
 Prior to installing the OpenDXL Broker, create a directory structure to contain the broker's configuration and log files. 
 
