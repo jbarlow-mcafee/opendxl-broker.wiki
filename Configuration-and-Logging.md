@@ -66,6 +66,7 @@ The `dxlbroker.conf` file contains configuration settings for the OpenDXL Broker
 | -----|---------|-------------|
 | messageSizeLimit | 1048576 | The maximum message size that can be sent over the fabric. |
 | logLevel | info | The logging level for the broker.<br><br>Valid values include: `debug`, `info`, `warn`, and `error`. |
+| listenPort | 8883| The listen port for the broker.<br><br>NOTE: This is the port of the broker within the container (not the one mapped externally via the host). This value should never be changed as it would require a change to the associated `Dockerfile`.  |
 
 
 # dxlconsole.conf
