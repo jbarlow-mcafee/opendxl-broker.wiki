@@ -8,7 +8,7 @@
 
 # Overview
 
-The following file structure will be created in the specified output directory when the OpenDXL Bootstrap application is executed with the `application-template`.
+This pages contains descriptions of the configuration and logging files that are used by the OpenDXL Broker.
 
 # Directory Structure and File Summary
 
@@ -56,6 +56,7 @@ Each of the files and directories listed above are described in detail below.
 | | broker.crt | The certificate for the OpenDXL Broker. |
 | | console.log | The log file for the OpenDXL Broker Management Console. |
 | | dxlbroker.log | The log file for the OpenDXL Broker. |
+| policy\\ | | Contains policy information for the OpenDXL Broker.<br><br>This directory is for future enhancements and is not currently being used. |
 
 # dxlbroker.conf
 
