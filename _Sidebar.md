@@ -1,10 +1,9 @@
 [[Home]]
  
-**OpenDXL Bootstrap Application**
+**OpenDXL Broker**
 
 * [[Overview]]
 * [[Prerequisites]]
-* [Latest Release](https://github.com/opendxl/opendxl-bootstrap-python/releases/latest)
 * [[FAQ]]
 
 **Configuration**
