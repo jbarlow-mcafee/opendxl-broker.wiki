@@ -1,5 +1,5 @@
 [ ![](images/kitematic-install-1.png) ](images/kitematic-install-1.png)
-<caption align="middle">asdfasdfasdf</caption>(Click on image to zoom)
+**(Click to zoom)**
 
 
 [ ![](images/kitematic-install-2.png) ](images/kitematic-install-2.png)
