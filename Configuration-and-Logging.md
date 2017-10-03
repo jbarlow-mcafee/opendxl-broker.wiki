@@ -72,4 +72,4 @@ The `dxlbroker.conf` file contains configuration settings for the OpenDXL Broker
 
 # dxlconsole.conf
 
-sdfsdfsdf
+The `dxlconsole.conf` file contains configuration settings for the OpenDXL Broker Management Console.
