@@ -1,4 +1,8 @@
-This page walks through the steps necessary to install the OpenDXL Broker using the Kitematic Graphical User Interface.
+This page walks through the steps necessary to install the OpenDXL Broker using the Kitematic Graphical User Interface. 
+
+## Create OpenDXL stucture
+
+The first step.
 
 [ ![](images/kitematic-install-0.png) ](images/kitematic-install-0.png)
 
