@@ -34,4 +34,5 @@ The parameters are as follows:
 | Name  | Recommended | Description |
 |-------|-------------|-------------|
 | container&#x2011;name | opendxl&#x2011;broker | The name to associate with the OpenDXL Broker container that is being created. |
+| host-console-port | 8443 | The port used to access the OpenDXL Broker Management Console via the host system. |
 
