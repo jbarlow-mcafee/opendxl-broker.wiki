@@ -51,3 +51,29 @@ If the command is successful, the output should appear similar to the following:
 `
 d4a5fe7b2f33376d27ed0bbc576a7d06781580331605e3430dced2d84ce95143
 `
+
+## Validate installation
+
+At this point, the OpenDXL Broker has been configured and should be running. 
+
+[ ![](images/kitematic-install-5.png) ](images/kitematic-install-5.png)
+
+To validate that the OpenDXL Broker is running successfully, click on the **`Home`** tab as shown in the screen shot above. Confirm that the ports are assigned correctly in the **`IP & PORTS`** portion of the Kitematic interface and that no errors exist within **`CONTAINER LOGS`**.
+
+## Validate Logging and Configuration Files
+
+To validate that the OpenDXL Broker logging and configuration files have been created successfully, examine the contents of the `opendxl-broker` folder that was created [previously](#create-opendxl-directory-stucture).
+
+[ ![](images/kitematic-install-files.png) ](images/kitematic-install-files.png)
+
+The contents of the `opendxl-broker` folder should look similar to the screen shot above.
+
+## OpenDXL Broker Management Console
+
+To confirm that the management console is running correctly, open a browser and navigate to the IP address and port (8443) of the management console (via `https://` protocol as shown in the **`IP & PORTS`** portion of the Kitematic interface (see [Validate Installation](#validate-installation) section above).
+
+[ ![](images/console-login.png) ](images/console-login.png)
+
+The browser should display the management console as shown above. See the [Management Console Documenation](Console-Overview) for more information on using the console (including login information).
+
+
