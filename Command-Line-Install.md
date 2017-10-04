@@ -33,5 +33,5 @@ The parameters are as follows:
 
 | Name  | Recommended | Description |
 |-------|-------------|-------------|
-| sdfsf | sdfsdf      |      sdfsf  |
+| container-name | `opendxl-broker` | The name of OpenDXL Broker container to create |
 
