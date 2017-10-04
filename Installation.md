@@ -16,6 +16,15 @@ The following table provides links to install Docker on a variety of operating s
 
 ## Install Kitematic (Recommended)
 
-Kitematic provides a graphical front-end to Docker. Kitematic is installed by default with Docker Toolbox. For Windows and Mac flavors of Docker a menu item is available within the Docker application that provides step-by-step instructions on how to install Kitematic. 
+Kitematic provides a graphical front-end to Docker. Kitematic is installed by default with Docker Toolbox. For Windows and Mac OS flavors of Docker a menu item is available within the Docker application that provides step-by-step instructions on how to install Kitematic. 
 
 It is highly recommended that Kitematic is installed as it provides an intuitive way to search and install images from [Docker Hub](https://hub.docker.com/) (cloud repository). It also greatly simplifies the management of Docker images and containers.
+
+## Install OpenDXL Broker
+
+The next step is to create the OpenDXL Broker Docker container. 
+
+The links below provide step-by-step instructions to install the OpenDXL Broker:
+ 
+* [Graphical/Kitematic](Kitematic-Install) (Recommended)
+* [Command Line Interface (CLI)](Command-Line-Install)
