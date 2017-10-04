@@ -45,7 +45,7 @@ After the ports have been updated, click the **`Save`** button to persist the ch
 
 ## Configure Volume
 
-When a container is created via Kitematic it will select a location for the OpenDXL Broker `VOLUME`. The OpenDXL Broker `VOLUME` contains the broker's configuration and log files (see for more information).
+When a container is created via Kitematic it will select a location for the OpenDXL Broker `VOLUME`. The OpenDXL Broker `VOLUME` contains the broker's configuration and log files (see [Configuration and Logging](Configuration-and-Logging) for more information).
 
 
 [ ![](images/kitematic-install-4.png) ](images/kitematic-install-4.png)
