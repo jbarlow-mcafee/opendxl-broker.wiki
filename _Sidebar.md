@@ -4,8 +4,8 @@
 
 * [[Overview]]
 * [[Installation]]
-  * [Graphical](Kitematic-Install) (Kitematic)
-  * [Command Line](Command-Line-Install)
+  * [Graphical](Graphical-OpenDXL-Broker-Installation) (Kitematic)
+  * [Command Line](Command-Line-OpenDXL-Broker-Installation)
 * [[Configuration and Logging]]
 * [[FAQ]]
 
