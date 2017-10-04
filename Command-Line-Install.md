@@ -33,5 +33,5 @@ The parameters are as follows:
 
 | Name  | Recommended | Description |
 |-------|-------------|-------------|
-| container\-name | `opendxl\-broker` | The name to associate with the OpenDXL Broker container that is being created. |
+| container-name | `opendxl-broker` | The name to associate with the OpenDXL Broker container that is being created. |
 
