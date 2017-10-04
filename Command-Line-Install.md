@@ -32,7 +32,7 @@ The parameters are as follows:
 | container&#x2011;name | opendxl&#x2011;broker | The name to associate with the OpenDXL Broker container that is being created. |
 | host&#x2011;console&#x2011;port | 8443 | The port used to access the OpenDXL Broker Management Console via the host system. |
 | host&#x2011;broker&#x2011;port | 8443 | The port used to access the OpenDXL Broker via the host system. |
-| host&#x2011;log&#x2011;and&#x2011;config&#x2011;dir | The folder created [previously](#create-opendxl-directory-stucture). | The folder that was created to contain the OpenDXL Broker logging and configuration files. <br><br>![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **NOTE:** Windows paths must be transformed when being passed via the `VOLUME` (`-v`) argument.<br><br>Backslashes must be changed to forward slashes. The drive letter and colon should be changed from "`<drive letter>:`" to "`/<drive letter lowercase>/". |
+| host&#x2011;log&#x2011;and&#x2011;config&#x2011;dir | The folder created [previously](#create-opendxl-directory-stucture). | The folder that was created to contain the OpenDXL Broker logging and configuration files. <br><br>![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **NOTE:** Windows paths must be transformed when being passed via the `VOLUME` (`-v`) argument. Back slashes must be changed to forward slashes. The drive letter and colon should be changed from "`<drive letter>:`" to "`/<drive letter lowercase>/`". |
 
 The following is an example of a Docker `run` command for a Windows host system:
 
