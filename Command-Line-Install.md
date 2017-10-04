@@ -28,4 +28,8 @@ The structure of the command line is as follows:
 ``
 docker run -d --name <container-name> -p <host-console-port>:8443 -p <host-broker-port>:8883 -v <host-log-and-config-dir>:/dxlbroker-volume opendxl/opendxl-broker
 ``
+The parameters are as follows:
+| Name  | Recommended | Description |
+|-------|-------------|-------------|
+| sdfsf | sdfsdf      |      sdfsf  |
 
