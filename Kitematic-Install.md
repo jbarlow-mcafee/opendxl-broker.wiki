@@ -41,6 +41,8 @@ In this step, the container will be edited to have specific ports assigned from 
 
 Next, click on the **`Hostname/Ports`** sub-tab within the container's settings as shown above. Each of the ports that are exposed from the container are listed along with the currently mapped IP address and port from the host system. Click on each of the ports for the host and switch their values to map the container port values (8443 and 8883) as shown above.
 
+After the ports have been updated, click the **`Save`** button to persist the changes.
+
 [ ![](images/kitematic-install-4.png) ](images/kitematic-install-4.png)
 
 [ ![](images/kitematic-install-5.png) ](images/kitematic-install-5.png)
