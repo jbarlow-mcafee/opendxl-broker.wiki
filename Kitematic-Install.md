@@ -53,6 +53,8 @@ In this step, the container will be edited to map its `VOLUME` to the `opendxl-b
 
 To initiate editing of the container's `VOLUME`, click on the **`Volumes`** sub-tab within the container's settings as shown above. Click on the **`CHANGE`** button and select the `opendxl-broker` folder that was created previously.
 
+Once the local folder has been assigned to the `VOLUME` the container will automatically be restarted and the configuration and logging files will be created in the `opendxl-broker` folder.
+
 [ ![](images/kitematic-install-5.png) ](images/kitematic-install-5.png)
 
 [ ![](images/kitematic-install-files.png) ](images/kitematic-install-files.png)
