@@ -2,8 +2,9 @@ This page walks through the steps necessary to install the OpenDXL Broker using 
 
 ## Install Docker
 
-The first step is to install Docker. The following table provides links to install Docker on a variety of operating systems.
+The first step is to install Docker. 
 
+The following table provides links to install Docker on a variety of operating systems.
 
 | Operating System | Download Page |
 |------------------|---------------|
