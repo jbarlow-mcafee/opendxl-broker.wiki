@@ -12,6 +12,7 @@ The following table provides links to install Docker on a variety of operating s
 | Previous Mac Versions | https://www.docker.com/products/docker-toolbox |
 | Windows 10 | https://store.docker.com/editions/community/docker-ce-desktop-windows |
 | Previous Windows Versions | https://www.docker.com/products/docker-toolbox |
+| Linux and Other Server Platforms | https://docs.docker.com/engine/installation/#server |
 
 ## Install Kitematic (Recommended)
 
