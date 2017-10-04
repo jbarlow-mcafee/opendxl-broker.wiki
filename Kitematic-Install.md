@@ -73,7 +73,7 @@ The contents of the `opendxl-broker` folder should look similar to the screen sh
 
 ## OpenDXL Broker Management Console
 
-To confirm that the management console is running correctly, open a browser and navigate to the IP address and port (8443) of the management console as shown in the **`IP & PORTS`** portion of the Kitematic interface (see ).
+To confirm that the management console is running correctly, open a browser and navigate to the IP address and port (8443) of the management console as shown in the **`IP & PORTS`** portion of the Kitematic interface (see [Validate Installation](#validate-installation) section above).
 
 [ ![](images/console-login.png) ](images/console-login.png)
 
