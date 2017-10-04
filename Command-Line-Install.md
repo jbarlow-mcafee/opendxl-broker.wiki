@@ -54,9 +54,7 @@ d4a5fe7b2f33376d27ed0bbc576a7d06781580331605e3430dced2d84ce95143
 
 ## Validate installation
 
-At this point, the OpenDXL Broker has been configured and should be running. 
-
-To validate that the OpenDXL Broker is running successfully, run the Docker `status` command.
+At this point, the OpenDXL Broker container should be running. To validate that broker is running successfully, execute the Docker `status` command.
 
 ## Validate Logging and Configuration Files
 
