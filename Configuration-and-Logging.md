@@ -4,7 +4,7 @@
 * [Directory Structure and File Summary](#directory-structure-and-file-summary)
 * Detailed file descriptions
   * [dxlbroker.conf](#dxlbrokerconf)
-  * [dxlconsole.conf](#dxlconsoleconf)
+  * [dxlconsole.config](#dxlconsoleconfig)
 
 # Overview
 
