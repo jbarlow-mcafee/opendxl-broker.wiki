@@ -2,7 +2,7 @@ The OpenDXL Broker Management Console is a web-based interface for managing and 
 
 The URL format for the console is as follows:
 
-`http://<docker host>:<console port>`
+`https://<docker host>:<console port>`
 
 | Field | Description |
 |-------|-------------|
