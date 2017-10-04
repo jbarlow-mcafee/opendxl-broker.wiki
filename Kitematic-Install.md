@@ -65,11 +65,13 @@ To validate that the OpenDXL Broker is running successfully, click on the **`Hom
 
 ## Validate Logging and Configuration Files
 
-To validate that the OpenDXL Broker logging and configuration files have been created successfully, examine the content of the `opendxl-broker` folder that was created [previously](#create-opendxl-directory-stucture).
+To validate that the OpenDXL Broker logging and configuration files have been created successfully, examine the contents of the `opendxl-broker` folder that was created [previously](#create-opendxl-directory-stucture).
 
 [ ![](images/kitematic-install-files.png) ](images/kitematic-install-files.png)
 
 The contents of the `opendxl-broker` folder should look similar to the screen shot above.
+
+## OpenDXL Broker Management Console
 
 [ ![](images/console-login.png) ](images/console-login.png)
 
