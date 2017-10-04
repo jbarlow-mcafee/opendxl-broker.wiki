@@ -46,6 +46,4 @@ docker run -d --name opendxl-broker -p 8443:8443 -p 8883:8883  -v /c/Users/csmit
 
 If the command is successful, the output should appear similar to the following:
 
-```
-d4a5fe7b2f33376d27ed0bbc576a7d06781580331605e3430dced2d84ce95143
-```
+```d4a5fe7b2f33376d27ed0bbc576a7d06781580331605e3430dced2d84ce95143```
