@@ -27,4 +27,4 @@ The next step is to create the OpenDXL Broker Docker container.
 The links below provide step-by-step instructions to install the OpenDXL Broker:
  
 * [Graphical/Kitematic](Kitematic-Install) (Recommended)
-* [Command Line Interface (CLI)](Command-Line-Install)
+* [Command Line Interface](Command-Line-Install)
