@@ -86,6 +86,6 @@ To confirm that the management console is running correctly, open a browser and 
 
 [ ![](images/console-login.png) ](images/console-login.png)
 
-The browser should display the management console as shown above. See the [Management Console Documenation](Console-Overview) for more information on using the console (including login information).
+The browser should display the management console as shown above. See the [Management Console Documentation](Console-Overview) for more information on using the console (including login information).
 
 
