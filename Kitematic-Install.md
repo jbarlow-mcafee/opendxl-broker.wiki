@@ -55,7 +55,13 @@ To initiate editing of the container's `VOLUME`, click on the **`Volumes`** sub-
 
 Once the local folder has been assigned to the `VOLUME` the container will automatically be restarted and the configuration and logging files will be created in the `opendxl-broker` folder.
 
+## Validate installation
+
+At this point, the OpenDXL Broker has been configured and should be running. 
+
 [ ![](images/kitematic-install-5.png) ](images/kitematic-install-5.png)
+
+To validate that the OpenDXL Broker is running successfully, click on the **`opendxl-broker`** container within **`Containers`** section located in the upper-left portion of the Kitematic interface.
 
 [ ![](images/kitematic-install-files.png) ](images/kitematic-install-files.png)
 
