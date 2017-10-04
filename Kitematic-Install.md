@@ -77,4 +77,6 @@ To confirm that the management console is running correctly, open a browser and 
 
 [ ![](images/console-login.png) ](images/console-login.png)
 
+The form of the 
+
 
