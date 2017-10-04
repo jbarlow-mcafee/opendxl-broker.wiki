@@ -63,7 +63,7 @@ Use the following command to list that status of the currently running container
 
 ### Example List Containers Output
 
-The output of the list contains command should look similar to the following:
+The output of the list containers command should look similar to the following:
 
 ```
 CONTAINER ID        IMAGE                    COMMAND                  CREATED             STATUS              PORTS                                            NAMES
