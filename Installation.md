@@ -25,6 +25,5 @@ It is highly recommended that Kitematic is installed as it provides an intuitive
 The next step is to create the OpenDXL Broker Docker container. 
 
 The links below provide step-by-step instructions to install the OpenDXL Broker based on the preferred installation method:
- 
-* [Graphical/Kitematic](Kitematic-Install) (Recommended)
-* [Command Line Interface](Command-Line-Install)
+* [Graphical](Graphical-OpenDXL-Broker-Installation) (Kitematic)
+* [Command Line Interface](Command-Line-OpenDXL-Broker-Installation)
