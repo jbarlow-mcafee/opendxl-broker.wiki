@@ -43,6 +43,10 @@ Next, click on the **`Hostname/Ports`** sub-tab within the container's settings 
 
 After the ports have been updated, click the **`Save`** button to persist the changes.
 
+## Configure Volume
+
+blah balh
+
 [ ![](images/kitematic-install-4.png) ](images/kitematic-install-4.png)
 
 [ ![](images/kitematic-install-5.png) ](images/kitematic-install-5.png)
