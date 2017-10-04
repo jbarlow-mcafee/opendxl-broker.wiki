@@ -53,7 +53,6 @@ Each of the files and directories listed above are described in detail below.
 | | ca-broker.key | The private key for the Broker Certificate Authority (CA). This key is used to sign broker certificates. |
 | | ca-client.crt | The bundle of certificate authorities (CAs) for OpenDXL clients. This bundle is used by the broker to determine the authenticity of connecting OpenDXL clients. |
 | logs\\ | | This directory contains the log files associated with the OpenDXL Broker. |
-| | broker.crt | The certificate for the OpenDXL Broker. |
 | | console.log | The log file for the OpenDXL Broker Management Console. |
 | | dxlbroker.log | The log file for the OpenDXL Broker. |
 | policy\\ | | Contains policy information for the OpenDXL Broker.<br><br>This directory is for future enhancements and is not currently being used. |
