@@ -8,7 +8,7 @@ In the screenshot above, a certificate is being generated for use with the [Open
 
 # Client Configuration Bundle
 
-Once the `Generate` button is pressed, a client configuration bundle named `opendxlclientconfig.zip` will be generated and downloaded. The bundle contains the files necessary for an OpenDXL Client to connect to the OpenDXL Broker.
+Once the `Generate` button is pressed, a client configuration bundle named `opendxlclientconfig.zip` will be generated and downloaded. The bundle contains the files necessary for an [OpenDXL Client](https://github.com/opendxl/opendxl-client-python) to connect to the OpenDXL Broker.
 
 | File      | Description |
 | ----------|-------------|
