@@ -35,7 +35,7 @@ When a container is created via Kitematic it dynamically selects available ports
 
 [ ![](images/kitematic-install-2.png) ](images/kitematic-install-2.png)
 
-In this step, the specific ports will be assigned from the host to the container. To initiate editing of the container's settings, click on the **`Settings`** tab as shown in the screen shot above.
+In this step, the container will be edited to have specific ports assigned from the host to the container. To initiate editing of the container's settings, click on the **`Settings`** tab as shown in the screen shot above.
 
 
 [ ![](images/kitematic-install-3.png) ](images/kitematic-install-3.png)
