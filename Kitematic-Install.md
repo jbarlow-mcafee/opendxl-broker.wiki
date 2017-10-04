@@ -31,7 +31,9 @@ Click the **`CREATE`** button for the `opendxl\opendxl-broker` Docker image as s
 
 ## Configure Container Ports
 
-blah blah
+When a container is created via Kitematic it dynamically selects available ports on the Docker host system to map to the ports being exposed by the container. In the screenshot above, it has selected port 32857 to map to 8443 (management console) and port 32856 to map to 8883 (broker/MQTT).
+
+In this step, the specific ports will be assigned from the host to the container. To initiate editing of the container's settings, click on the **`Settings`** tab as shown in the screen shot above.
 
 [ ![](images/kitematic-install-2.png) ](images/kitematic-install-2.png)
 
