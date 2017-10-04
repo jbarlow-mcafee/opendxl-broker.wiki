@@ -56,9 +56,7 @@ d4a5fe7b2f33376d27ed0bbc576a7d06781580331605e3430dced2d84ce95143
 
 At this point, the OpenDXL Broker has been configured and should be running. 
 
-[ ![](images/kitematic-install-5.png) ](images/kitematic-install-5.png)
-
-To validate that the OpenDXL Broker is running successfully, click on the **`Home`** tab as shown in the screen shot above. Confirm that the ports are assigned correctly in the **`IP & PORTS`** portion of the Kitematic interface and that no errors exist within **`CONTAINER LOGS`**.
+To validate that the OpenDXL Broker is running successfully, run the Docker `status` command.
 
 ## Validate Logging and Configuration Files
 
