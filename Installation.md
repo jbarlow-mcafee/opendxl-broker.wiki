@@ -15,4 +15,4 @@ The following table provides links to install Docker on a variety of operating s
 
 ## Install Kitematic (Recommended)
 
-
+Kitematic provides a graphical front-end to Docker. Kitematic is installed by default with Docker Toolbox. For other flavors of Docker a menu item is available in the Docker application that provides instructions on how to install Kitematic. 
