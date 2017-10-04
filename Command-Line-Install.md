@@ -54,7 +54,19 @@ d4a5fe7b2f33376d27ed0bbc576a7d06781580331605e3430dced2d84ce95143
 
 ## Validate installation
 
-At this point, the OpenDXL Broker container should be running. To validate that broker is running successfully, execute the Docker `status` command.
+At this point, the OpenDXL Broker container should be running. To validate that broker is running successfully, execute the Docker `ps` command (list containers command).
+
+### Example Run Command
+
+The following is an example of a Docker `run` command for a Windows host system:
+
+`
+docker run -d --name opendxl-broker -p 8443:8443 -p 8883:8883  -v /c/Users/myuser/opendxl/opendxl-broker:/dxlbroker-
+volume opendxl/opendxl-broker
+`
+### Example Run Command Output
+
+If the command is successful, the output should appear similar to the following:
 
 ## Validate Logging and Configuration Files
 
