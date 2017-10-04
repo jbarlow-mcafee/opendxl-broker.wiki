@@ -44,7 +44,7 @@ Each of the files and directories listed above are described in detail below.
 | console\\ | | This directory contains configuration files for the OpenDXL Broker Management Console. |
 | | dxlclient.config | This file contains the information necessary for the OpenDXL Broker Management Console to connect to the OpenDXL Broker. <br><br>NOTE: This file should never need to be modified. |
 | | dxlclient.config.tmpl | This template file is used to create the client configuration file that is included with a generated client configuration package (see [[Generate Client Configuration Page]]). <br><br>The `dxlclient.config` file that is created from this template contains the settings necessary for OpenDXL clients to connect to the OpenDXL Broker.<br><br>This file can be edited to include additional host names, IP addresses, and ports for resolving a connection to the OpenDXL Broker. |
-| | dxlconsole.config | The configuration file for the OpenDXL Broker Management Console. |
+| | dxlconsole.config | The configuration file for the OpenDXL Broker Management Console.<br><br>See [dxlconsole.config](#dxlconsole.config) for detailed information regarding this configuration file. |
 | | logging.config | Configuration file that contains logging settings for the OpenDXL Broker Management Console.  |
 | keystore\\ | | This directory contains the required PKI files for the OpenDXL Broker. |
 | | broker.crt | The certificate for the OpenDXL Broker. |
@@ -69,9 +69,9 @@ The `dxlbroker.conf` file contains configuration settings for the OpenDXL Broker
 | logLevel | info | The logging level for the broker.<br><br>Valid values include: `debug`, `info`, `warn`, and `error`. |
 | logNotices | false | Whether to log "notice" messages (when a client connects/disconnects, etc.). |
 
-# dxlconsole.conf
+# dxlconsole.config
 
-The `dxlconsole.conf` file contains configuration settings for the OpenDXL Broker Management Console. While the majority of settings in this file should not be changed, the following table contains a subset of properties that are candidates for modification:
+The `dxlconsole.config` file contains configuration settings for the OpenDXL Broker Management Console. While the majority of settings in this file should not be changed, the following table contains a subset of properties that are candidates for modification:
 
 | Name | Default | Description |
 | -----|---------|-------------|
