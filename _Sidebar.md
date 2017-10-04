@@ -5,7 +5,7 @@
 * [[Overview]]
 * [[Installation]]
   * [Graphical](Kitematic-Install) (Kitematic)
-  * Command Line
+  * [Command Line](Command-Line-Install)
 * [[Configuration and Logging]]
 * [[FAQ]]
 
