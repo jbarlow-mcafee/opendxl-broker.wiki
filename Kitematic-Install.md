@@ -8,7 +8,7 @@ It is highly recommended that a root "opendxl" directory exists. This root direc
 
 [ ![](images/kitematic-install-0.png) ](images/kitematic-install-0.png)
 
-The structure should look as follows:
+The structure should appear as follows:
 
 ```
 opendxl\ 
