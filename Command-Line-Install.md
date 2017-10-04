@@ -38,6 +38,10 @@ The parameters are as follows:
 | host&#x2011;broker&#x2011;port | 8443 | The port used to access the OpenDXL Broker via the host system. |
 | host&#x2011;log&#x2011;and&#x2011;config&#x2011;dir | The folder created [previously](#create-opendxl-directory-stucture). | The folder that was created to contain the OpenDXL Broker logging and configuration files. |
 
+> ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **NOTE:** Windows paths must be transformed when being passed via the `VOLUME` (`-v`) argument.
+>
+> For example: `C:\Users\myuser\opendxl\openxl-broker`
+
 The following is an example of a Docker `run` command for a Windows host system:
 
 `
