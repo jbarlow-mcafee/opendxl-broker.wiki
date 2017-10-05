@@ -27,9 +27,9 @@ The next step is to execute the Docker `run` command to create the OpenDXL Broke
 
 The structure of the Docker `run` command line is as follows:
 
-``
+```
 docker run -d --name <container-name> -p <host-console-port>:8443 -p <host-broker-port>:8883 -v <host-log-and-config-dir>:/dxlbroker-volume opendxl/opendxl-broker
-``
+```
 
 The parameters are as follows:
 
