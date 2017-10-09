@@ -1,6 +1,5 @@
 A user name and password must be provided to login to the OpenDXL Broker Console.
 
-[[images/consolelogin.png]]
 <img src="images/consolelogin.png" alt="" width="700px" height="532px">
 
 The default login credentials are as follows:
