@@ -6,7 +6,7 @@ Prior to installing the OpenDXL Broker, create a directory structure to contain 
 
 It is highly recommended that a root "opendxl" directory is created. This root directory will be common across the OpenDXL Broker, applications, and clients. Within the root "opendxl" directory, create a "opendxl-broker" directory which will contain the configuration and log files for the broker. 
 
-[ ![](images/kitematic-install-0.png) ](images/kitematic-install-0.png)
+<a href="images/kitematic-install-0.png"><img src="images/kitematic-install-0.png" alt="" width="700px" height="293px"></a>
 
 The structure should appear as follows:
 
@@ -80,7 +80,7 @@ Ensure that the container named "opendxl-broker" (the name specified when creati
 
 To validate that the OpenDXL Broker logging and configuration files have been created successfully, examine the contents of the `opendxl-broker` folder that was created [previously](#create-opendxl-directory-stucture).
 
-[ ![](images/kitematic-install-files.png) ](images/kitematic-install-files.png)
+<a href="images/kitematic-install-files.png"><img src="images/kitematic-install-files.png" alt="" width="700px" height="293px"></a>
 
 The contents of the `opendxl-broker` folder should look similar to the screen shot above.
 
@@ -96,7 +96,7 @@ The output should appear similar to the following:
 
 `192.168.99.100`
 
-[ ![](images/console-login.png) ](images/console-login.png)
+<a href="images/console-login.png"><img src="images/console-login.png" alt="" width="700px" height="532px"></a>
 
 The browser should display the management console as shown above. See the [Management Console Documentation](Console-Overview) for more information on using the console (including login information).
 
