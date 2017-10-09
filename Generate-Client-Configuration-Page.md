@@ -1,6 +1,5 @@
 The "Generate Client Configuration" page is used to generate a client configuration bundle that contains the files necessary for an OpenDXL Client to connect to the OpenDXL Broker.
 
-[[images/generateclientconfiguration.png]]
 <a href="images/generateclientconfiguration.png"><img src="images/generateclientconfiguration.png" alt="" width="700px" height="530px"></a>
 
 The only required field in the form is `Common Name` which is a human readable name that can be used to identify the certificate. 
