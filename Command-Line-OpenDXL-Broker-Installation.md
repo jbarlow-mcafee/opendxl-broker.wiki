@@ -88,14 +88,6 @@ The contents of the `opendxl-broker` folder should look similar to the screen sh
 
 To confirm that the management console is running correctly, open a browser and navigate to the IP address and port (8443) of the management console using `https`. 
 
-To determine the host IP address execute the following Docker command:
-
-`docker-machine ip`
-
-The output should appear similar to the following:
-
-`192.168.99.100`
-
 <a href="images/console-login.png"><img src="images/console-login.png" alt="" width="700px" height="532px"></a>
 
 The browser should display the management console as shown above. See the [Management Console Documentation](Console-Overview) for more information on using the console (including login information).
