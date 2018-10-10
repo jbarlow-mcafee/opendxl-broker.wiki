@@ -11,9 +11,9 @@
 **Configuration**
 
 * [Overview](Configuration-Overview)
-  * config
-    * [[dxlbroker.conf.defaults]]
-    * [[dxlconsole.config]]
+  * *config*
+  * [[dxlbroker.conf.defaults]]
+  * [[dxlconsole.config]]
 
 **Management Console**
 
