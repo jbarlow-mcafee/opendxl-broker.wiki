@@ -6,7 +6,6 @@
 * [[Installation]]
   * [Graphical](Graphical-OpenDXL-Broker-Installation) (Kitematic)
   * [Command Line](Command-Line-OpenDXL-Broker-Installation)
-* [[Configuration and Logging]]
 * [[FAQ]]
 
 **Configuration**
