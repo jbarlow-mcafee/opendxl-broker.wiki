@@ -2,7 +2,7 @@
 
 ## Feature Comparison
 
-| Feature | MQTT | DXL | 
+| Feature | MQTT Broker | DXL Broker | 
 |---------|--------------|-----|
 | 100% standards compliant | `yes` | no |
 | Full topic wildcarding | `yes` | no (only supports multi-level) | 
