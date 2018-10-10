@@ -6,6 +6,8 @@ The service request/response performance test determines how many request-respon
 
 All of the clients send request messages to a particular client (that is representing the service). The client that is exposing the service in turn processes the incoming requests and sends back unique response messages to each invoking client. Each of these round-trips represents a single request-response transaction. In this particular suite of tests, each of the clients sent a total of 50 requests. Subsequent requests were not sent from a given client until the currently outstanding request had completed successfully.
 
+Since Mosquitto does not support a "service-based" model like DXL directly, the clients all send their requests to a well-known topic that represents the "service" being invoked. 
+
 <img src="images/perf-service-request-response.png" alt="" width="704px" height="416px">
 
 | Client Count | Mosquitto Broker (Request-response per second) | DXL Broker (Request-response per second) | Percent -Improvement |
