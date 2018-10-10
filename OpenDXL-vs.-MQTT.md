@@ -12,7 +12,7 @@ In addition to being performant and secure, several other features were required
 * Multi-broker hubs to support failover
 * Topic-based routing
 
-It is also worth noting that DXL does not make any modifications to the MQTT protocol itself. DXL messages are simply a specific payload format that is recognized by DXL brokers. In fact, the DXL payload format has been tested across a wide variety of other protocols outside of MQTT. 
+It is also worth noting that DXL does not make any modifications to the MQTT protocol itself, and is in fact is not MQTT-specific. DXL messages are simply a specific payload format that is recognized by DXL brokers. In fact, the DXL payload format has been tested across a wide variety of other protocols outside of MQTT. 
 
 The following table contains a feature-by-feature comparison between a typical MQTT broker and a DXL broker.
 
