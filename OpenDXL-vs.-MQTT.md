@@ -14,5 +14,5 @@
 | Multi-broker hubs (failover) | no | `yes` |
 | Topic-based routing | no | `yes` |
 | Supports multi-tenancy | no | `yes` |
-| Message filtering (to specific clients) | no | `yes` |
-| Message filtering (to specific brokers) | no | `yes` |
+| Message filtering in broker (to specific clients) | no | `yes` |
+| Message filtering in broker (to specific brokers) | no | `yes` |
