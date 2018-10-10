@@ -1,6 +1,4 @@
-# dxlbroker.conf.defaults
-
-The `dxlbroker.conf` file contains configuration settings for the OpenDXL Broker. While the majority of settings in this file should not be changed, the following table contains a subset of properties that are candidates for modification:
+The `dxlbroker.conf.defaults` file contains configuration settings for the OpenDXL Broker. While the majority of settings in this file should not be changed, the following table contains a subset of properties that are candidates for modification:
 
 | Name | Default | Description |
 | -----|---------|-------------|
