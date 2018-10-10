@@ -21,7 +21,7 @@ The following table contains a feature-by-feature comparison between a typical M
 | Feature | MQTT Broker | DXL Broker | 
 |---------|--------------|-----|
 | 100% standards compliant | `yes` | no |
-| Full topic wildcarding | `yes` | no (only supports multi-level, single-level may be added pending performance improvements ) | 
+| Full topic wildcarding | `yes` | no (only supports multi-level, single-level may be added pending performance improvements) | 
 | All QOS levels | `yes` | no (only supports QOS 0, other levels may be added pending performance improvements) |
 | Supports unencrypted connections | `yes` | no (TLS-based mutual authentication only) |
 | Persistent session support | `yes ` | no |
