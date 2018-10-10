@@ -8,9 +8,13 @@ However, in reality, the goals of DXL and MQTT are quite different.
 
 In addition to being performant and secure, several other features were required by DXL that are outside of the MQTT specification:
 * Multi-tenancy support
-* RESTful-like service based model with load-balancing and failover
-* Multi-broker hubs for failover
+* RESTful-like service-based model with load-balancing and failover
+* Multi-broker hubs to support failover
 * Topic-based routing
+
+It is also worth noting that DXL does not make any modifications to the MQTT protocol itself. DXL messages are simply a specific payload format that is recognized by DXL brokers. In fact, the DXL payload format has been testing with a variety of other protocols outside of MQTT. 
+
+The following table contains a feature-by-feature comparison between a typical MQTT broker and a DXL broker.
 
 ## Feature Comparison
 
