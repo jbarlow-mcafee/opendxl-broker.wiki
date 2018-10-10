@@ -9,6 +9,8 @@
 * [[Configuration and Logging]]
 * [[FAQ]]
 
+**Configuration**
+
 **Management Console**
 
 * [Overview](Console-Overview)
