@@ -17,3 +17,4 @@
 | Supports multi-tenancy | no | `yes` |
 | Message filtering in broker (to specific clients) | no | `yes` |
 | Message filtering in broker (to specific brokers) | no | `yes` |
+| Client and CA-based certificate topic authorization | no | `yes` |
