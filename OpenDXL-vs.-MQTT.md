@@ -4,7 +4,7 @@ There has historically been a lot of confusion when discussing how a DXL broker 
 
 However, in reality, the goals of DXL and MQTT are quite different. 
 * MQTT is a standard and the goal of an MQTT-compliant broker (such as Mosquitto) is to implement all aspects of the standard completely across a broad range of platforms. 
-* The goal for the DXL broker is to create a highly-scalable (see [[Performance]]), secure, and optimized broker with a minimal footprint. 
+* The goal for the DXL broker is to create a highly-scalable (see [[Performance]]), secure, and optimized broker that requires a minimal footprint (for both on-premise and cloud-based deployments). 
 
 In addition to being performant and secure, several other features were required by DXL that are outside of the MQTT specification:
 * Multi-tenancy support
