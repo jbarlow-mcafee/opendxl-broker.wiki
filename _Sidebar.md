@@ -14,7 +14,7 @@
 * Configuration Files
   * [[dxlbroker.conf.defaults]]
   * [[dxlconsole.config]]
-* Policy
+* Policy Files
   * [[brokerstate.policy]]
   * [[topicauth.policy]]
 
