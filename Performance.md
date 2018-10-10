@@ -1,5 +1,3 @@
-# Overview
-
 ## Service Request/Response
 
 The service request/response performance test determines how many request-response invocations are completed per second across a specific number of clients (10k, 50k, 100k). 
