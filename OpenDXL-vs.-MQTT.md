@@ -12,3 +12,4 @@
 | Geographic service affinity (zones) | no | `yes` |
 | Service failover | no | `yes` |
 | Multi-broker hubs (failover) | no | `yes` |
+| Topic-based routing | no | `yes` |
