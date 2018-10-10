@@ -18,7 +18,7 @@ The following table contains a feature-by-feature comparison between a typical M
 
 ## Feature Comparison
 
-| Feature | MQTT Broker | DXL Broker | 
+| Feature | MQTT Broker | OpenDXL Broker | 
 |---------|--------------|-----|
 | 100% standards compliant | `yes` | no |
 | Full topic wildcarding | `yes` | no (only supports multi-level, single-level may be added pending performance improvements) | 
