@@ -10,7 +10,7 @@
 
 **Configuration**
 * [Overview](Configuration-Overview)
-** [[dxlbroker.conf.defaults]]
+  * [[dxlbroker.conf.defaults]]
 
 **Management Console**
 
