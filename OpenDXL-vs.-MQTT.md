@@ -8,6 +8,7 @@
 | Full topic wildcarding | `yes` | no (only supports multi-level) | 
 | All QOS levels | `yes` | no (only supports QOS 0) |
 | Supports unencrypted connections | `yes` | no (TLS-based mutual authentication only) |
+| Persistent session support | `yes ` | no |
 | RESTful-like services | no | `yes` |
 | Service registry and meta-data | no | `yes` |
 | Load-balanced services | no | `yes` |
