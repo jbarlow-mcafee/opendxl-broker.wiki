@@ -5,6 +5,8 @@
 | Feature | MQTT | DXL | 
 |---------|--------------|-----|
 | 100% standards compliant | `yes` | no |
-| Supports full topic wildcarding | `yes` | no (only supports multi-level) | 
-| Supports all QOS levels | `yes` | no (only supports QOS 0) |
-| Supports RESTful-like services | no | `yes` |
+| Full topic wildcarding | `yes` | no (only supports multi-level) | 
+| All QOS levels | `yes` | no (only supports QOS 0) |
+| RESTful-like services | no | `yes` |
+| Load-balanced services | no | `yes` |
+| Geographic service affinity (zones) | no | `yes` |
