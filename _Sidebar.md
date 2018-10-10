@@ -8,7 +8,7 @@
   * [Command Line](Command-Line-OpenDXL-Broker-Installation)
 * [[FAQ]]
 
-**Configuration**
+**Configuration and Logging**
 
 * [Overview](Configuration-Overview)
   * [[dxlbroker.conf.defaults]]
