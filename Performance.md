@@ -10,6 +10,8 @@ Since Mosquitto does not support a "service-based" model like DXL directly, the 
 
 <img src="images/perf-service-request-response.png" alt="" width="704px" height="416px">
 
+Performance Test Results:
+
 | Client Count | Mosquitto Broker (Request-response per second) | DXL Broker (Request-response per second) | Percent -Improvement |
 | --- | ---:| ---:| ---:|
 | 10k | 1,513  | 20,810 | 1275% |
