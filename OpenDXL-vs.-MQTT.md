@@ -18,4 +18,4 @@
 | Message filtering in broker (to specific clients) | no | `yes` |
 | Message filtering in broker (to specific brokers) | no | `yes` |
 | Client and CA-based certificate topic authorization | no | `yes` |
-| Highly performant for large number of clients and topics | no | `yes` (see ) |
+| Highly performant for large numbers of clients and topics | no | `yes` (see ) |
