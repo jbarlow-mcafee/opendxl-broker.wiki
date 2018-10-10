@@ -4,4 +4,4 @@
 
 | Feature | Typical MQTT | DXL | Description |
 |---------|--------------|-----|-------------|
-| 100% standards compliant |**yes** | no | |
+| 100% standards compliant | `**yes**` | no | |
