@@ -13,3 +13,4 @@
 | Service failover | no | `yes` |
 | Multi-broker hubs (failover) | no | `yes` |
 | Topic-based routing | no | `yes` |
+| Multi-tenant support | no | `yes` |
