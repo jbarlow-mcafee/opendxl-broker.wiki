@@ -2,6 +2,8 @@
 
 ## Service Request/Response
 
+The service request/response test determines how many request-response invocations are completed per second across a specific number of clients (10k, 50k, 100k). 
+
 <img src="images/perf-service-request-response.png" alt="" width="704px" height="416px">
 
 | Client Count | Mosquitto Broker (Request-response per second) | DXL Broker (Request-response per second) | Percent -Improvement |
