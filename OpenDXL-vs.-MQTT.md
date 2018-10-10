@@ -2,7 +2,7 @@
 
 There has historically been a lot of confusion when discussing how a DXL broker is different from an MQTT broker. The majority of this confusion stems from the fact that the OpenDXL Broker utilizes a highly-modified fork of the popular [Mosquitto](https://mosquitto.org/) broker as its core messaging layer.
 
-However, in reality, the goals of DXL and MQTT are quite different. MQTT is a standard and the goal of an MQTT-compliant broker (such as Mosquitto) is to implement all aspects of the standard completely. The goal for the DXL broker is to create a highly-scalable, secure, and optimized broker with a minimal footprint. 
+However, in reality, the goals of DXL and MQTT are quite different. MQTT is a standard and the goal of an MQTT-compliant broker (such as Mosquitto) is to implement all aspects of the standard completely across a broad range of platforms. The goal for the DXL broker is to create a highly-scalable, secure, and optimized broker with a minimal footprint. 
 
 ## Feature Comparison
 
