@@ -15,3 +15,4 @@
 | Topic-based routing | no | `yes` |
 | Supports multi-tenancy | no | `yes` |
 | Message filtering (to specific clients) | no | `yes` |
+| Message filtering (to specific brokers) | no | `yes` |
