@@ -1,6 +1,4 @@
-### Table of Contents
-
-This pages contains descriptions of the configuration and logging files that are used by the OpenDXL Broker.
+This page contains descriptions of the configuration and logging files that are used by the OpenDXL Broker.
 
 # Directory Structure and File Summary
 
