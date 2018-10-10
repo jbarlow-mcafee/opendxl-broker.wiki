@@ -9,10 +9,10 @@
 * [[FAQ]]
 
 **Configuration**
-* [Overview](Configuration-Overview)
 
-* [[dxlbroker.conf.defaults]]
-* [[dxlconsole.config]]
+* [Overview](Configuration-Overview)
+  * [[dxlbroker.conf.defaults]]
+  * [[dxlconsole.config]]
 
 **Management Console**
 
