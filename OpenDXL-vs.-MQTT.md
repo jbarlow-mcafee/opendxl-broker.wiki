@@ -1,5 +1,7 @@
 # Overview
 
+There has historically been a lot of confusion when discussing how a DXL broker is different from an MQTT broker. The majority of this confusion stems from the fact that the OpenDXL Broker utilizes a highly-modified fork of the popular [Mosquitto](https://mosquitto.org/) broker.
+
 ## Feature Comparison
 
 | Feature | MQTT Broker | DXL Broker | 
