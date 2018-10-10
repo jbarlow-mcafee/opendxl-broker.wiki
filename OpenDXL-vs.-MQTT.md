@@ -9,6 +9,7 @@
 | All QOS levels | `yes` | no (only supports QOS 0) |
 | Supports unencrypted connections | `yes` | no (TLS-based mutual authentication only) |
 | RESTful-like services | no | `yes` |
+| Service registry and meta-data | no | `yes` |
 | Load-balanced services | no | `yes` |
 | Geographic service affinity (zones) | no | `yes` |
 | Service failover | no | `yes` |
