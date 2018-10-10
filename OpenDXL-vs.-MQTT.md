@@ -7,6 +7,7 @@
 | 100% standards compliant | `yes` | no |
 | Full topic wildcarding | `yes` | no (only supports multi-level) | 
 | All QOS levels | `yes` | no (only supports QOS 0) |
+| Supports unencrypted connections | `yes` | no (TLS-based mutual authentication only) |
 | RESTful-like services | no | `yes` |
 | Load-balanced services | no | `yes` |
 | Geographic service affinity (zones) | no | `yes` |
