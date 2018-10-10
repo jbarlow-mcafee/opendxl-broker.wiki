@@ -10,3 +10,4 @@
 | RESTful-like services | no | `yes` |
 | Load-balanced services | no | `yes` |
 | Geographic service affinity (zones) | no | `yes` |
+| Service failover | no | `yes` |
