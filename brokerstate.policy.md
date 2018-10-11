@@ -6,7 +6,7 @@ The purpose of the broker state policy file is to define how the brokers compris
 
 ## Example
 
-The example below describes a fabric that is comprised of 5 distinct brokers. The fabric has a "root hub" (`rootHub`) that is comprised of `broker1` and `broker2`. Two of the brokers (`broker3` and `broker4`) are direct spokes off of the root hub. A final broker (`broker5`) connect to `broker4`.
+The example below describes a fabric that is comprised of 5 distinct brokers. The fabric has a "root hub" (`rootHub`) that is comprised of `broker1` and `broker2`. Two of the brokers (`broker3` and `broker4`) are direct spokes off of the root hub. A final broker (`broker5`) connects directly to `broker4`.
 
 ```json
 {
