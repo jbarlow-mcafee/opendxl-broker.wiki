@@ -1,6 +1,13 @@
-The "Generate Client Configuration" page is used to generate a client configuration bundle that contains the files necessary for an OpenDXL Client to connect to the OpenDXL Broker.
+The "Generate Configuration" page is used to generate:
 
-<a href="images/generateclientconfiguration.png"><img src="images/generateclientconfiguration.png" alt="" width="700px" height="530px"></a>
+* A "Client Configuration" bundle that contains the files necessary for an
+  OpenDXL Client to connect to the OpenDXL Broker.
+* A "Broker Keystore" bundle that contains the files necessary for an OpenDXL
+  Broker to determine the authenticity of connecting OpenDXL clients.
+
+Select the type of bundle to generate from the "Configuration Type" dropdown.
+
+![generate client configuration](images/generateclientconfiguration.png)
 
 The only required field in the form is `Common Name` which is a human readable name that can be used to identify the certificate. 
 
@@ -8,7 +15,12 @@ In the screenshot above, a certificate is being generated for use with the [Open
 
 # Client Configuration Bundle
 
-Once the `Generate` button is pressed, a client configuration bundle named `opendxlclientconfig.zip` will be generated and downloaded. The bundle contains the files necessary for an [OpenDXL Client](https://github.com/opendxl/opendxl-client-python) to connect to the OpenDXL Broker.
+When `Client Configuration` is selected in the `Configuration Type` dropdown
+and the `Generate` button is pressed, a client configuration bundle named
+`opendxlclientconfig.zip` will be generated and downloaded. The bundle contains
+the files necessary for an
+[OpenDXL Client](https://github.com/opendxl/opendxl-client-python) to connect
+to the OpenDXL Broker.
 
 | File      | Description |
 | ----------|-------------|
@@ -16,3 +28,21 @@ Once the `Generate` button is pressed, a client configuration bundle named `open
 | client.key | The private key for the OpenDXL Client. |
 | client.crt | The certificate for the OpenDXL Client. |
 | ca-broker.crt | The bundle of certificate authorities (CAs) for the broker. This bundle is used by an OpenDXL client to determine the authenticity of the broker that is being connected to. |
+
+# Broker Keystore Bundle
+
+When `Broker Keystore` is selected in the `Configuration Type` dropdown and
+the `Generate` button is pressed, a broker keystore bundle named
+`opendxlbrokerkeystore.zip` will be generated and downloaded. The bundle
+contains the files necessary for an OpenDXL Broker to determine the
+authenticity of connecting OpenDXL clients. This option can be used to generate
+the keystore for a new OpenDXL Broker which will connect (bridge) to an
+existing broker.
+
+| File   | Description |
+| -------|-------------|
+| broker.crt | The private key for the new OpenDXL Broker. |
+| broker.key | The certificate for the new OpenDXL Broker. |
+| ca&#x2011;broker.crt | The bundle of certificate authorities (CAs) for the broker. This bundle is used by an OpenDXL client or broker to determine the authenticity of the broker that is being connected to. |
+| ca&#x2011;client.crt | The bundle of certificate authorities (CAs) for OpenDXL clients. This bundle is used by the broker to determine the authenticity of connecting OpenDXL clients. |
+| ca&#x2011;brokers.lst | This file contains a list of thumbprints for broker certificates and/or CAs that are used to validate that a broker establishing a bridge to this broker is authorized. (validate incoming connections) |
