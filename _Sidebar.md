@@ -12,7 +12,7 @@
 
 **Configuration and Logging**
 
-* [Overview](Configuration-Overview)
+* [Overview](Configuration-Overview) (All files and dirs)
 * Configuration Files
   * [[dxlbroker.conf.defaults]]
   * [[dxlconsole.config]]
