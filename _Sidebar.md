@@ -19,7 +19,10 @@
 * Policy Files
   * [[brokerstate.policy]]
   * [[topicauth.policy]]
-* [[Step By Step Bridging]]
+
+**Internal Documentation**
+
+* [Doxygen](https://opendxl.github.io/opendxl-broker/docs/html) (Broker)
 
 **Management Console**
 
