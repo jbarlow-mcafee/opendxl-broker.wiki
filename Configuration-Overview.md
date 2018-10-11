@@ -51,6 +51,6 @@ Each of the files and directories listed above are described in detail below.
 | logs\\ | | This directory contains the log files associated with the OpenDXL Broker. |
 | | console.log | The log file for the OpenDXL Broker Management Console. |
 | | dxlbroker.log | The log file for the OpenDXL Broker. |
-| policy\\ | | Contains policy information for the OpenDXL Broker.<br><br>Policy files differ from configuration files due to the fact that they must be identical across all of the brokers in a DXL fabric (configuration files contain broker-specific settings). |
+| policy\\ | | Contains policy information for the OpenDXL Broker.<br><br>Policy files differ from configuration files due to the fact that they **must be identical** across all of the brokers in a DXL fabric (configuration files contain broker-specific settings). |
 
 
