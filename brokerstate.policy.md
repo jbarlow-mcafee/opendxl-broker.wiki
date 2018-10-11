@@ -76,8 +76,8 @@ The broker state policy file is comprised of two arrays (one for describing `hub
 
 | Field | Description |
 |-------|-------------|
-| id | A unique identifier for the Hub. |
-| parentId | The identifier of the hub or broker for the hub to connect (bridge) to. Leave blank to not have the hub initiate a bridge connection. |
+| id | A unique identifier for the hub. |
+| parentId | The identifier of the hub or broker for this hub to connect (bridge) to. If blank, the hub will not initiate an outgoing bridge connection (only incoming bridge connections are possible). |
 
 ### Broker Fields
 
