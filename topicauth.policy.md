@@ -2,9 +2,9 @@
 
 The topic authorization file contains authorization rules for topics on a DXL fabric.
 
-Topics are open by default. Any topics that are to be restricted to certain clients must be listed within this file. Clients are identified by the thumbprint of their certificate. This policy also supports using the thumbprints of certificate authorities which would apply to any certificates that have been signed by that CA (or as part of a chain containing the CA).
-
 **It is important to note that an identical copy of this policy file must exist on each broker within the fabric for topic authorization to work correctly.**
+
+Topics are open by default. Any topics that are to be restricted to certain clients must be listed within this file. Clients are identified by the thumbprint of their certificate. This policy also supports using the thumbprints of certificate authorities which would apply to any certificates that have been signed by that CA (or as part of a chain containing the CA).
 
 The format for the topic authorization policy file is JSON. It is also worth noting that C-style comments are allowed within the file.
 
