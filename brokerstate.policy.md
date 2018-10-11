@@ -6,7 +6,7 @@ The purpose of the broker state policy file is to define how the brokers compris
 
 ## Example
 
-``
+```json
 {
     "hubs": [
         {
@@ -52,4 +52,4 @@ The purpose of the broker state policy file is to define how the brokers compris
         }
     ]
 }
-``
+```
