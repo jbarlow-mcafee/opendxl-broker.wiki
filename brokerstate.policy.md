@@ -70,7 +70,7 @@ A crude textual drawing of the fabric above is show below:
 
 ## Format
 
-The broker state policy file is comprised of two arrays (one for `hubs` and one for `brokers`). The fields for each of these types are detailed below.
+The broker state policy file is comprised of two arrays (one for describing `hubs` and one for describing `brokers`). The fields for each of these types are detailed below.
 
 ### Hub Fields
 
