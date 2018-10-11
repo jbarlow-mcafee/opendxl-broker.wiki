@@ -56,6 +56,6 @@ Each of the files and directories listed above are described in detail below.
 | policy\\ | | Contains policy information for the OpenDXL Broker.<br><br>Policy files differ from configuration files due to the fact that they **must be identical** across all of the brokers in a DXL fabric (configuration files contain broker-specific settings). |
 | | brokerstate.policy  | The purpose of the broker state policy file is to define how the brokers comprising a DXL fabric should connect (bridge) to each other. (See [[brokerstate.policy]] for more information) |
 | | general.policy  |  |
-| | topicauth.policy  |  |
+| | topicauth.policy  | The topic authorization file contains authorization rules for topics on a DXL fabric. (See [[topicauth.policy]] for more information) |
 
 
