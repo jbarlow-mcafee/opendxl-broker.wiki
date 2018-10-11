@@ -16,7 +16,7 @@ The thumbprint must be in the following format (no colons and lowercase):
 
 The following is an example of a valid authorization policy:
 
-```json
+```
 {
     "send": [
         {
