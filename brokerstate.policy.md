@@ -67,3 +67,7 @@ A crude textual drawing of the fabric above is show below:
                      |
                  (broker5)
 ```
+
+## Format
+
+The broker state policy file is comprised of two arrays (one for `hubs` and one for `brokers`). The fields for each of these types are detailed below.
