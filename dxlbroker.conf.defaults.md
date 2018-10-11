@@ -2,7 +2,7 @@ The `dxlbroker.conf.defaults` file contains configuration settings for the OpenD
 
 | Name | Default | Description |
 | -----|---------|-------------|
-| brokerId | (random guid) | The identifier for the broker. This identifier is also used when defining a DXL fabric via the [[brokerstate.policy]] file.<br><br>This identifier can be changed to be more human-readable (hostname, etc.), simplifying its use within other broker-related files.|
+| brokerId | (random guid) | The identifier for the broker.<br><br>This identifier is also used when defining a DXL fabric via the [[brokerstate.policy]] file.<br><br>This identifier can be changed to be more human-readable (hostname, etc.), simplifying its use within other broker-related files.|
 | maxLogFiles | 10 | The maximum number of log files to create (log files are rotated). |
 | messageSizeLimit | 1048576 | The maximum message size (in bytes) that can be sent over the fabric. |
 | listenPort | 8883| The listen port for the broker with the conainer.<br><br>NOTE: This is the port of the broker within the container (not the one mapped externally via the host). This value should never be changed as it would require a change to the associated `Dockerfile`.  |
