@@ -26,6 +26,7 @@ The following table contains a feature-by-feature comparison between a typical M
 | Supports unencrypted connections | `yes` | no (TLS-based mutual authentication only) |
 | Persistent session support | `yes ` | no |
 | Arbitrary connection identifiers | `yes ` | no (forces identifier to correspond to client certificate's fingerprint) |
+| Multiple connections for same identifier | `no` | yes (introduces concept of per-client instances) |
 | RESTful-like services | no | `yes` |
 | Service registry and meta-data | no | `yes` |
 | Load-balanced services | no | `yes` |
