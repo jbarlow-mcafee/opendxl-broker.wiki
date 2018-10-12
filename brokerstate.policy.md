@@ -77,12 +77,15 @@ The broker state policy file is comprised of two arrays (one for describing `hub
 | Field | Description |
 |-------|-------------|
 | id | A unique identifier for the hub. |
-| parentId | The identifier of the hub or broker for this hub to connect (bridge) to. If blank, the hub will not initiate an outgoing bridge connection (only incoming bridge connections are possible). |
+| parentId | (optional) The identifier of the hub or broker for this hub to connect (bridge) to. If blank, the hub will not initiate an outgoing bridge connection (only incoming bridge connections are possible). |
 
 ### Broker Fields
 
 | Field | Description |
 |-------|-------------|
 | id | The identifier associated with the broker (must match the broker identifier (`brokerId`) in the [[dxlbroker.conf.defaults]] file for the corresponding broker). |
-| parentId | The identifier of the hub or broker for this broker to connect (bridge) to. If blank, the broker will not initiate an outgoing bridge connection (only incoming bridge connections are possible). |
+| parentId | (optional) The identifier of the hub or broker for this broker to connect (bridge) to. If blank, the broker will not initiate an outgoing bridge connection (only incoming bridge connections are possible). |
+| hostname | The host name or IP address of the broker. |
+| port | The port for the broker. |
+| altHostname | (optional) An alternate host name or IP address of the broker. |
 
