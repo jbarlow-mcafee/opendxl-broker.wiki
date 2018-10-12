@@ -16,7 +16,8 @@ The following `openssl` command output piped through `sed` generates a compatibl
 
 ```
 openssl x509 -in <certificate-file> -fingerprint -noout \
-    | sed -e 's/://g' -e 's/.*=\(.*\)/\L\1/'```
+    | sed -e 's/://g' -e 's/.*=\(.*\)/\L\1/'
+```
 
 ## Example
 
