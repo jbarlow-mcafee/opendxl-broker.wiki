@@ -12,7 +12,7 @@ The thumbprint must be in the following format (no colons and lowercase):
 
 ```0a97b7282ab8fc30a1be704ed6c208fb7637ddeb```
 
-The following `openssl` command output piped through `sed` generates a compatible thumbprint:
+The following `openssl` output piped through `sed` generates a compatible thumbprint:
 
 ```
 openssl x509 -in <certificate-file> -fingerprint -noout \
