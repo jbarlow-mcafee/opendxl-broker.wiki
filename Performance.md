@@ -1,3 +1,11 @@
+# Overview
+
+The following performance results were measured against a recent version of Mosquitto (1.5.2) and a recent version of the OpenDXL Broker.
+
+All of the performance tests were conducted within the same controlled environment. The same server was used to host both the Mosquitto and OpenDXL broker. Further, all of the clients used throughout the tests were identical. Further, the code that is running on all of the clients is identical. Therefore, everything is the same from the MQTT protocol level (payloads, QOS, etc.).
+
+Finally, the numbers reported are from the perspective of the clients being tested (not from the broker's perspective). Thus, network latency and any potential client performance issues are included as part of the results.
+
 ## Service Request/Response
 
 The service request/response performance test determines how many request-response invocations are completed per second across a specific number of clients (10k, 50k, 100k). 
