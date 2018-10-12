@@ -78,6 +78,7 @@ The broker state policy file is comprised of two arrays (one for describing `hub
 |-------|-------------|
 | id | A unique identifier for the hub. |
 | parentId | (optional) The identifier of the hub or broker for this hub to connect (bridge) to. If blank, the hub will not initiate an outgoing bridge connection (only incoming bridge connections are possible). |
+| serviceZone | (optional) The name of the service zone that is established at this hub. |
 
 ### Broker Fields
 
@@ -88,4 +89,5 @@ The broker state policy file is comprised of two arrays (one for describing `hub
 | hostname | The host name or IP address of the broker. |
 | port | The port for the broker. |
 | altHostname | (optional) An alternate host name or IP address of the broker. |
+| serviceZone | (optional) The name of the service zone that is established at this broker. |
 
