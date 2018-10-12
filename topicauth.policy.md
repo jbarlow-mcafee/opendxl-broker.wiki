@@ -14,7 +14,9 @@ The thumbprint must be in the following format (no colons and lowercase):
 
 The following `openssl` command output piped through `sed` generates a compatible thumbprint:
 
-```openssl x509 -in <certificate-file> -fingerprint -noout | sed -e 's/://g' -e 's/.*=\(.*\)/\L\1/'```
+```
+openssl x509 -in <certificate-file> -fingerprint -noout \
+    | sed -e 's/://g' -e 's/.*=\(.*\)/\L\1/'```
 
 ## Example
 
