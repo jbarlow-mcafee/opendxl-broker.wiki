@@ -3,7 +3,7 @@
 **OpenDXL Broker**
 
 * [[Overview]]
-* [[OpenDXL vs. MQTT]]
+* [[Comparison with MQTT]]
 * [[Performance]]
 * [[Installation]]
   * [Graphical](Graphical-OpenDXL-Broker-Installation) (Kitematic)
