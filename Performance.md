@@ -6,7 +6,7 @@ All of the clients send request messages to a particular client (that is represe
 
 Since Mosquitto does not support a "service-based" model like DXL directly, the clients all send their requests to a well-known topic that represents the "service" being invoked. 
 
-<img src="images/perf-events.png" alt="" width="704px" height="416px">
+<img src="images/perf-service-request-response.png" alt="" width="704px" height="416px">
 
 ### Performance Test Results
 
@@ -20,7 +20,7 @@ Since Mosquitto does not support a "service-based" model like DXL directly, the 
 
 The events performance test determines how many events are delivered per second across a specific number of clients (10k, 50k, 100k). 
 
-<img src="images/perf-service-request-response.png" alt="" width="846px" height="501px">
+<img src="images/perf-events.png" alt="" width="846px" height="501px">
 
 ### Performance Test Results
 
