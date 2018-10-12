@@ -18,7 +18,7 @@ Since Mosquitto does not support a "service-based" model like DXL directly, the 
 
 ## Events
 
-The events performance test determines how many events are delivered per second across a specific number of clients (10k, 50k, 100k). 
+The events performance test determines how many events are delivered per second across a specific number of clients (10k, 50k, 100k). Each event sent will be received by all of the clients. The test is complete when all of the clients have received all of the sent events.
 
 <img src="images/perf-events.png" alt="" width="709px" height="420px">
 
