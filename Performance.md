@@ -15,3 +15,17 @@ Since Mosquitto does not support a "service-based" model like DXL directly, the 
 | 10k | 1,513  | 20,810 | 1275% |
 | 50k | 150 | 18,662 | 12341% |
 | 100k | 70 | 17,006 | 24194% |
+
+## Events
+
+The events performance test determines how many events are delivered per second across a specific number of clients (10k, 50k, 100k). 
+
+<img src="images/perf-service-request-response.png" alt="" width="846px" height="501px">
+
+### Performance Test Results
+
+| Client Count | Mosquitto Broker (Events per second) | DXL Broker (Events per second) | Percent Improvement |
+| --- | ---:| ---:| ---:|
+| 10k | 38,458  | 177,469 |  |
+| 50k | 10,433 | 116,603|  |
+| 100k | 4153| 105,504 |  |
