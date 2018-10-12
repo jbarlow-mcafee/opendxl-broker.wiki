@@ -53,10 +53,13 @@ The broker state policy file is comprised of two arrays (one for describing `sen
 
 | Field | Description |
 |-------|-------------|
-|  |  |
+| topic  | The topic to restrict which clients can send messages to.  |
+| clients  | An array containing the clients or CAs (as identified by certificate thumbprint) that are allowed to send messages to the topic. |
 
 ### Receive Restriction Fields
 
 | Field | Description |
 |-------|-------------|
-| |  |
+| topic  | The topic to restrict which clients can receive messages from.  |
+| clients  | An array containing the clients or CAs (as identified by certificate thumbprint) that are allowed to receive messages from the topic. |
+
