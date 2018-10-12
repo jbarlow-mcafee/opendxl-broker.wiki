@@ -25,6 +25,7 @@ The following table contains a feature-by-feature comparison between a typical M
 | All QOS levels | `yes` | no (only supports QOS 0, other levels may be added pending performance improvements) |
 | Supports unencrypted connections | `yes` | no (TLS-based mutual authentication only) |
 | Persistent session support | `yes ` | no |
+| Arbitrary connection identifiers | `yes ` | no (forces identifier to correspond to client certificate's fingerprint) |
 | RESTful-like services | no | `yes` |
 | Service registry and meta-data | no | `yes` |
 | Load-balanced services | no | `yes` |
