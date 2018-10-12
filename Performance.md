@@ -28,4 +28,4 @@ The events performance test determines how many events are delivered per second 
 | --- | ---:| ---:| ---:|
 | 10k | 38,458  | 177,469 |  |
 | 50k | 10,433 | 116,603|  |
-| 100k | 4153| 105,504 |  |
+| 100k | 4,153| 105,504 |  |
