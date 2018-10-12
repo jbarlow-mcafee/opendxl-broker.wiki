@@ -35,5 +35,5 @@ The events performance test determines how many events are delivered per second 
 | Client Count | Mosquitto Broker (Events per second) | DXL Broker (Events per second) | Percent Improvement |
 | --- | ---:| ---:| ---:|
 | 10k | 38,458  | 177,469 | 361% |
-| 50k | 10,433 | 133,484 | 1018% |
+| 50k | 10,433 | 133,484 | 1179% |
 | 100k | 4,153| 105,504 | 2440% |
