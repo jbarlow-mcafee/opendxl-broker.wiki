@@ -6,7 +6,7 @@ All of the clients send request messages to a particular client (that is represe
 
 Since Mosquitto does not support a "service-based" model like DXL directly, the clients all send their requests to a well-known topic that represents the "service" being invoked. 
 
-<img src="images/perf-service-request-response.png" alt="" width="704px" height="416px">
+<img src="images/perf-events.png" alt="" width="704px" height="416px">
 
 ### Performance Test Results
 
