@@ -16,7 +16,7 @@ Since Mosquitto does not support a "service-based" model like DXL directly, the 
 
 ![](images/perf-service-request-response.png)
 
-### Performance Test Results
+### Results
 
 | Client Count | Mosquitto Broker (Request-response per second) | DXL Broker (Request-response per second) | Percent Improvement |
 | --- | ---:| ---:| ---:|
@@ -30,7 +30,7 @@ The events performance test determines how many events are delivered per second 
 
 ![](images/perf-events.png)
 
-### Performance Test Results
+### Results
 
 | Client Count | Mosquitto Broker (Events per second) | DXL Broker (Events per second) | Percent Improvement |
 | --- | ---:| ---:| ---:|
