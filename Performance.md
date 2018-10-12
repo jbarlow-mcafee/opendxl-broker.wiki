@@ -1,6 +1,6 @@
 # Overview
 
-The following performance tests were executed against a recent version of Mosquitto (1.5.2) and the OpenDXL Broker.
+The following performance tests were executed against recent versions of Mosquitto (1.5.2) and the OpenDXL Broker.
 
 All of the performance tests were conducted within the same controlled environment. The same server was used to host both the Mosquitto and OpenDXL broker. Further, all of the clients used throughout the tests were identical (including the code used to perform the testing). Therefore, everything is the same from the MQTT protocol level (payloads, QOS, etc.).
 
