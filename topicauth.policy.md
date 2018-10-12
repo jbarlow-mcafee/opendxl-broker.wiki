@@ -54,7 +54,9 @@ The following is an example of a valid authorization policy:
 
 ## Format
 
-The broker state policy file is comprised of two arrays (one for describing `send` restrictions and one for describing `receive` restrictions). The fields for each of these restriction types are detailed below.
+The broker state policy file is comprised of two arrays (one for describing `send` restrictions and one for describing `receive` restrictions). 
+
+The fields for each of these restriction types are detailed below.
 
 ### Send Restriction Fields
 
