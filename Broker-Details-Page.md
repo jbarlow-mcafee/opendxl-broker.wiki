@@ -1,6 +1,6 @@
 The "Broker Details" page contains high-level information about the OpenDXL Broker.
 
-<a href="images/brokerdetails.png"><img src="images/brokerdetails.png" alt="" width="700px" height="530px"></a>
+![](images/brokerdetails.png)
 
 | Name      | Description |
 | ----------|-------------|
